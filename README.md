@@ -1,2 +1,2 @@
 # Fridge — Firmware Releases  
-Репозиторий с собранными прошивками для OTA-обновления Fridge.
+Репозиторий с [прошивками](https://github.com/alekslegkih/firmwarefr/releases) для OTA-обновления Fridge.
